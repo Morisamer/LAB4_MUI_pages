@@ -1,0 +1,175 @@
+Compiled with problems:
+×
+ERROR in src/building/Building.tsx:55:17
+TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: { component: ElementType<any, keyof IntrinsicElements>; } & TypographyOwnProps & CommonProps & Omit<any, "children" | ... 9 more ... | "variantMapping">): Element | null', gave the following error.
+    Property 'component' is missing in type '{ children: string; key: string; variant: "body1"; paragraph: true; sx: { textAlign: "justify"; }; }' but required in type '{ component: ElementType<any, keyof IntrinsicElements>; }'.
+  Overload 2 of 2, '(props: DefaultComponentProps<TypographyTypeMap<{}, "span">>): Element | null', gave the following error.
+    Type '{ children: string; key: string; variant: "body1"; paragraph: true; sx: { textAlign: "justify"; }; }' is not assignable to type 'IntrinsicAttributes & TypographyOwnProps & CommonProps & Omit<DetailedHTMLProps<HTMLAttributes<HTMLSpanElement>, HTMLSpanElement>, "children" | ... 9 more ... | "variantMapping">'.
+      Property 'paragraph' does not exist on type 'IntrinsicAttributes & TypographyOwnProps & CommonProps & Omit<DetailedHTMLProps<HTMLAttributes<HTMLSpanElement>, HTMLSpanElement>, "children" | ... 9 more ... | "variantMapping">'.
+    53 |             <Box>
+    54 |               {structure.description.map((paragraph) => (
+  > 55 |                 <Typography key={paragraph} variant="body1" paragraph sx={{ textAlign: 'justify' }}>
+       |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    56 |                   {paragraph}
+    57 |                 </Typography>
+    58 |               ))}
+ERROR in src/chart/components/GroupChart.tsx:49:17
+TS2322: Type '{ yAxis: { label: string; }[]; height: number; margin: { left: number; right: number; top: number; bottom: number; }; dataset: tGroup; xAxis: { scaleType: "band"; dataKey: string; }[]; series: { dataKey: string; label: string; }[]; barLabel: string | undefined; slotProps: { ...; }; }' is not assignable to type 'IntrinsicAttributes & BarChartProps & RefAttributes<HTMLDivElement>'.
+  Property 'barLabel' does not exist on type 'IntrinsicAttributes & BarChartProps & RefAttributes<HTMLDivElement>'.
+    47 |                 xAxis={[{ scaleType: 'band', dataKey: 'Группа' }]}
+    48 |                 series={seriesY}
+  > 49 |                 barLabel={seriesY.length === 1 ? 'value' : undefined}
+       |                 ^^^^^^^^
+    50 |                 slotProps={{
+    51 |                   legend: {
+    52 |                     position: { vertical: 'bottom', horizontal: 'center' },
+ERROR in src/chart/components/SettingChart.tsx:37:5
+TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: { component: ElementType<any, keyof IntrinsicElements>; } & StackOwnProps & CommonProps & Omit<any, keyof CommonProps | keyof StackOwnProps>): Element | null', gave the following error.
+    Property 'component' is missing in type '{ children: Element[]; direction: { xs: "column"; md: "row"; }; justifyContent: string; alignItems: string; divider: Element; spacing: number; sx: { my: number; }; }' but required in type '{ component: ElementType<any, keyof IntrinsicElements>; }'.
+  Overload 2 of 2, '(props: DefaultComponentProps<StackTypeMap<{}, "div">>): Element | null', gave the following error.
+    Type '{ children: Element[]; direction: { xs: "column"; md: "row"; }; justifyContent: string; alignItems: string; divider: Element; spacing: number; sx: { my: number; }; }' is not assignable to type 'IntrinsicAttributes & StackOwnProps & CommonProps & Omit<DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>, keyof CommonProps | keyof StackOwnProps>'.
+      Property 'justifyContent' does not exist on type 'IntrinsicAttributes & StackOwnProps & CommonProps & Omit<DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>, keyof CommonProps | keyof StackOwnProps>'.
+    35 |
+    36 |   return (
+  > 37 |     <Stack
+       |     ^^^^^^
+  > 38 |       direction={{ xs: 'column', md: 'row' }}
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 39 |       justifyContent="center"
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 40 |       alignItems="center"
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 41 |       divider={<Divider orientation="vertical" flexItem />}
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 42 |       spacing={2}
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 43 |       sx={{ my: 2 }}
+       | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 44 |     >
+       | ^^^^^^
+    45 |       <FormControl>
+    46 |         <FormLabel id="label-radio-group">Тип диаграммы:</FormLabel>
+    47 |         <RadioGroup
+ERROR in src/store.tsx:1:32
+TS2307: Cannot find module '@reduxjs/toolkit' or its corresponding type declarations.
+  > 1 | import { configureStore } from '@reduxjs/toolkit';
+      |                                ^^^^^^^^^^^^^^^^^^
+    2 | import listsReducer from './testing/features/quizSlice';
+    3 |
+    4 | const store = configureStore({
+ERROR in src/testing/components/SortableItem.tsx:1:29
+TS2307: Cannot find module '@dnd-kit/sortable' or its corresponding type declarations.
+  > 1 | import { useSortable } from '@dnd-kit/sortable';
+      |                             ^^^^^^^^^^^^^^^^^^^
+    2 | import { CSS } from '@dnd-kit/utilities';
+    3 | import DragIndicatorIcon from '@mui/icons-material/DragIndicator';
+    4 | import ListItem from '@mui/material/ListItem';
+ERROR in src/testing/components/SortableItem.tsx:2:21
+TS2307: Cannot find module '@dnd-kit/utilities' or its corresponding type declarations.
+    1 | import { useSortable } from '@dnd-kit/sortable';
+  > 2 | import { CSS } from '@dnd-kit/utilities';
+      |                     ^^^^^^^^^^^^^^^^^^^^
+    3 | import DragIndicatorIcon from '@mui/icons-material/DragIndicator';
+    4 | import ListItem from '@mui/material/ListItem';
+    5 | import ListItemButton from '@mui/material/ListItemButton';
+ERROR in src/testing/features/Matching.tsx:20:7
+TS2769: No overload matches this call.
+  Overload 1 of 2, '(props: { component: ElementType<any, keyof IntrinsicElements>; } & GridBaseProps & { sx?: SxProps<Theme> | undefined; } & Omit<...>): Element | null', gave the following error.
+    Property 'component' is missing in type '{ children: Element; container: true; spacing: number; justifyContent: string; }' but required in type '{ component: ElementType<any, keyof IntrinsicElements>; }'.
+  Overload 2 of 2, '(props: DefaultComponentProps<GridTypeMap<{}, "div">>): Element | null', gave the following error.
+    Type '{ children: Element; container: true; spacing: number; justifyContent: string; }' is not assignable to type 'IntrinsicAttributes & GridBaseProps & { sx?: SxProps<Theme> | undefined; } & Omit<DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>, "sx" | keyof GridBaseProps>'.
+      Property 'justifyContent' does not exist on type 'IntrinsicAttributes & GridBaseProps & { sx?: SxProps<Theme> | undefined; } & Omit<DetailedHTMLProps<HTMLAttributes<HTMLDivElement>, HTMLDivElement>, "sx" | keyof GridBaseProps>'.
+    18 |   if (type === 'S') {
+    19 |     return (
+  > 20 |       <Grid container spacing={2} justifyContent="center">
+       |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    21 |         <Grid size={{ xs: 12, md: 8 }}>
+    22 |           <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
+    23 |             Перетащите элементы так, чтобы они располагались в правильном порядке.
+ERROR in src/testing/features/Quiz.tsx:8:42
+TS2307: Cannot find module 'react-redux' or its corresponding type declarations.
+     6 | import Stack from '@mui/material/Stack';
+     7 | import Typography from '@mui/material/Typography';
+  >  8 | import { useDispatch, useSelector } from 'react-redux';
+       |                                          ^^^^^^^^^^^^^
+     9 | import type { RootState } from '../../store';
+    10 | import { quiz, TQuiz } from '../quizData';
+    11 | import Matching from './Matching';
+ERROR in src/testing/features/quizSlice.tsx:1:44
+TS2307: Cannot find module '@reduxjs/toolkit' or its corresponding type declarations.
+  > 1 | import { createSlice, PayloadAction } from '@reduxjs/toolkit';
+      |                                            ^^^^^^^^^^^^^^^^^^
+    2 |
+    3 | interface ListsState {
+    4 |   lists: string[][];
+ERROR in src/testing/features/quizSlice.tsx:15:15
+TS7006: Parameter 'state' implicitly has an 'any' type.
+    13 |   initialState,
+    14 |   reducers: {
+  > 15 |     addList: (state, action: PayloadAction<{ index: number; items: string[] }>) => {
+       |               ^^^^^
+    16 |       const { index, items } = action.payload;
+    17 |       state.lists[index] = items;
+    18 |     },
+ERROR in src/testing/features/quizSlice.tsx:19:23
+TS7006: Parameter 'state' implicitly has an 'any' type.
+    17 |       state.lists[index] = items;
+    18 |     },
+  > 19 |     setDraggedItems: (state, action: PayloadAction<{ index: number; items: string[] }>) => {
+       |                       ^^^^^
+    20 |       const { index, items } = action.payload;
+    21 |       if (index >= 0) {
+    22 |         state.lists[index] = items;
+ERROR in src/testing/features/quizSlice.tsx:25:18
+TS7006: Parameter 'state' implicitly has an 'any' type.
+    23 |       }
+    24 |     },
+  > 25 |     resetLists: (state, action: PayloadAction<string[][]>) => {
+       |                  ^^^^^
+    26 |       state.lists = action.payload;
+    27 |     },
+    28 |     clearLists: (state) => {
+ERROR in src/testing/features/quizSlice.tsx:28:18
+TS7006: Parameter 'state' implicitly has an 'any' type.
+    26 |       state.lists = action.payload;
+    27 |     },
+  > 28 |     clearLists: (state) => {
+       |                  ^^^^^
+    29 |       state.lists = [];
+    30 |     },
+    31 |   },
+ERROR in src/testing/features/SortableList.tsx:1:57
+TS2307: Cannot find module '@dnd-kit/core' or its corresponding type declarations.
+  > 1 | import { DndContext, DragEndEvent, closestCenter } from '@dnd-kit/core';
+      |                                                         ^^^^^^^^^^^^^^^
+    2 | import { SortableContext, arrayMove, verticalListSortingStrategy } from '@dnd-kit/sortable';
+    3 | import List from '@mui/material/List';
+    4 | import { useDispatch, useSelector } from 'react-redux';
+ERROR in src/testing/features/SortableList.tsx:2:73
+TS2307: Cannot find module '@dnd-kit/sortable' or its corresponding type declarations.
+    1 | import { DndContext, DragEndEvent, closestCenter } from '@dnd-kit/core';
+  > 2 | import { SortableContext, arrayMove, verticalListSortingStrategy } from '@dnd-kit/sortable';
+      |                                                                         ^^^^^^^^^^^^^^^^^^^
+    3 | import List from '@mui/material/List';
+    4 | import { useDispatch, useSelector } from 'react-redux';
+    5 | import type { RootState } from '../../store';
+ERROR in src/testing/features/SortableList.tsx:4:42
+TS2307: Cannot find module 'react-redux' or its corresponding type declarations.
+    2 | import { SortableContext, arrayMove, verticalListSortingStrategy } from '@dnd-kit/sortable';
+    3 | import List from '@mui/material/List';
+  > 4 | import { useDispatch, useSelector } from 'react-redux';
+      |                                          ^^^^^^^^^^^^^
+    5 | import type { RootState } from '../../store';
+    6 | import SortableItem from '../components/SortableItem';
+    7 | import { setDraggedItems } from './quizSlice';
+ERROR in src/testing/features/SortableList.tsx:41:30
+TS7006: Parameter 'item' implicitly has an 'any' type.
+    39 |       <SortableContext items={draggedItems} strategy={verticalListSortingStrategy}>
+    40 |         <List dense>
+  > 41 |           {draggedItems.map((item) => (
+       |                              ^^^^
+    42 |             <SortableItem key={item} item={item} />
+    43 |           ))}
+    44 |         </List>

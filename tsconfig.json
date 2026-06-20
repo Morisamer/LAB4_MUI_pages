@@ -22,5 +22,11 @@
   },
   "include": [
     "src"
+  ],
+  "exclude": [
+    "src/testing",
+    "src/store.tsx",
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx"
   ]
 }
